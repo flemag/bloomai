@@ -1,0 +1,76 @@
+.add-plant-form-container {
+  background-color: #eaf1ef; /* Vert très pâle */
+  padding: 25px;
+  border-radius: 8px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #d8e0dd;
+}
+
+.add-plant-form-container h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #2c5e4a; /* Vert forêt */
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #3a7c70; /* Vert sarcelle plus foncé */
+  font-size: 0.9rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Pour inclure padding et border dans la largeur */
+  font-size: 0.95rem;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4a9d8f; /* Vert sarcelle */
+  box-shadow: 0 0 0 2px rgba(74, 157, 143, 0.2);
+}
+
+.form-group input:disabled {
+  background-color: #e9ecef;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #d9534f; /* Rouge */
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.success-message {
+  color: #28a745; /* Vert */
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.add-plant-form-container button[type="submit"] {
+  width: 100%;
+  padding: 12px 20px;
+  margin-top: 10px;
+}
